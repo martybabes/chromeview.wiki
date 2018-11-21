@@ -2,7 +2,7 @@ Welcome to the chromeview wiki!
 
 _There remain a couple of know bugs in this app at the present time which should be resolved in the next month or so. _
 
-Download this companion to VIEWu Chrome App. It provides extended desktop usage to [VIEWu](https://github.com/martybabes/VIEWu) 
+Download this companion to VIEWu Chrome App. It provides extended desktop usage to [VIEWu](https://github.com/martybabes/VIEWu/wiki) 
 
 (Note - keep a  pre 2019 portable version of Google Chrome as Apps for Windows/iOS/Linux are being discontinued!)
 
